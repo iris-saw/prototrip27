@@ -1,0 +1,32 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# MediaPipe models
+models/*.task
+
+# Personal videos and datasets — never publish
+data/
+
+# Generated outputs
+outputs/
+
+# Local Kinovea results
+résultat Kinovea/
+
+# Archives
+*.zip
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Personal session profiles
+profiles/
+
+# Local duplicate of the public Kinovea reference
+/kinovea_reference.csv

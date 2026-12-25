@@ -1,0 +1,8 @@
+mediapipe>=0.10.30
+opencv-python-headless>=4.10
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.8
+scipy>=1.12
+streamlit>=1.50
+imageio-ffmpeg
